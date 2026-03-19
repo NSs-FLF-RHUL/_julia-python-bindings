@@ -31,3 +31,12 @@ jl.JuliaPkg.greet()
 ```
 
 would be the litmus test.
+
+## Inconvenient Truths
+
+Updating `JuliaPkg` does not seem to force it to be re-compiled when re-installing `python_pkg`.
+This could likely be fixed by forcing a particular version of `JuliaPkg` to be installed with `python_pkg`, but that would require the versions to be kept in sync.
+Though it's not the worst option, and likely is the only one that is going to consistently work.
+
+- Another option is to recommend updating through [`JuliaPkg`](https://github.com/JuliaPy/PyJuliaPkg), which gets bundled with `JuliaCall`.
+- Any yet another option would be to implement a method in the Python package like "check julia install" which can be called in Python and then just reaches out to `JuliaCall` to perform these updates. It would only have to be done once after each `pip install`.
