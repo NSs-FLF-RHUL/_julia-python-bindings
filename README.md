@@ -44,3 +44,5 @@ Though it's not the worst option, and likely is the only one that is going to co
 QSpin can be fetched from github too! Though will note that the current version in the `Project.toml` is an invalid specifier! So just left it out - can add the `"rev"` field to the `juliapkg.json` entry to specify `main` or a particular `SHA` / `tag` too.
 
 The `juliapkg.json` file needs to be marked as package data, so it is provided at install and thus an appropriate version of Julia can be installed for it.
+
+The `juliacall.ModuleValue` class is created at runtime... so typehinting is going to be fun...
