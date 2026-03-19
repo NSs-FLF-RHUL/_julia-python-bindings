@@ -4,6 +4,10 @@
       "uuid": "5c95d559-69c3-4e52-8aa1-eae418ed2750",
       "version": "0.1.1",
       "path": "../../"
+    },
+    "QSpin": {
+      "uuid": "3f62d152-8970-4ff6-93e2-b431c80450c4",
+      "url": "https://github.com/NSs-FLF-RHUL/QSpin"
     }
   }
 }

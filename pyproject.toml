@@ -25,6 +25,9 @@ requires = ["setuptools", "setuptools-scm"]
 [tool.setuptools]
 package-dir = { python_pkg = "pysrc/python_pkg" }
 
+[tool.setuptools.package-data]
+python_pkg = ["juliapkg.json"]
+
 [tool.setuptools_scm]
 local_scheme = "no-local-version"
 write_to = "pysrc/python_pkg/_version.py"

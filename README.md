@@ -40,3 +40,7 @@ Though it's not the worst option, and likely is the only one that is going to co
 
 - Another option is to recommend updating through [`JuliaPkg`](https://github.com/JuliaPy/PyJuliaPkg), which gets bundled with `JuliaCall`.
 - Any yet another option would be to implement a method in the Python package like "check julia install" which can be called in Python and then just reaches out to `JuliaCall` to perform these updates. It would only have to be done once after each `pip install`.
+
+QSpin can be fetched from github too! Though will note that the current version in the `Project.toml` is an invalid specifier! So just left it out - can add the `"rev"` field to the `juliapkg.json` entry to specify `main` or a particular `SHA` / `tag` too.
+
+The `juliapkg.json` file needs to be marked as package data, so it is provided at install and thus an appropriate version of Julia can be installed for it.
