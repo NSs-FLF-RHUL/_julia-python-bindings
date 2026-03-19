@@ -204,3 +204,4 @@ pyrightconfig.json
 .vscode/
 
 pysrc/**/_version.py
+outputs/
