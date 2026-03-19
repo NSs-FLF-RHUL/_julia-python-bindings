@@ -1,5 +1,9 @@
 # Experimenting with Python Bindings for Julia Packages
 
+:alert: This repository is a testing ground for providing a wrapper for a Julia package in Python.
+It is not intended to be used for production or analysis.
+The package API, configurations, and other organisational aspects may change suddenly and without warning.
+
 <https://github.com/JuliaPy/PythonCall.jl>
 <https://juliapy.github.io/PythonCall.jl/stable/juliacall/>
 
